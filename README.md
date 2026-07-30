@@ -1,2 +1,2 @@
-# Et5767.github.io
+# Ethan Bell
 Personal portfolio website showcasing my projects, research, and resume.
